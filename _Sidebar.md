@@ -1,4 +1,4 @@
-- [Getting started](Home)
+- [API Overview](Home)
 - [Authorization](Authorization)
 - Endpoints
   - [/user/profile](User-Profile)
