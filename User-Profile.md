@@ -1,4 +1,4 @@
-# /User/Profile
+# /user/profile
 This endpoint contains the user's personal bio and other preferences gathered during user onboarding and throughout use of the app. It contains a UserProfile object:
 
 ```swift
