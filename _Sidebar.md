@@ -2,4 +2,5 @@
 - [Authorization](Authorization)
 - Endpoints
   - [/user/profile](User-Profile)
+  - [/user/plan](Meal-Plan)
   - [/meals/suggested](Meals#mealssuggested)
