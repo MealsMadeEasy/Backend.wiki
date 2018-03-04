@@ -4,4 +4,4 @@
   - [/user/profile](User-Profile)
   - [/user/plan](Meal-Plan)
   - [/meals/suggested](Meals#mealssuggested)
-  - [/meals/{id}](Meal#mealid)
+  - [/meal/{id}](Meal#mealid)
