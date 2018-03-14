@@ -10,3 +10,4 @@ All API calls are standard REST calls, so GET, POST, PUT and other related verbs
  - **Jan 20, '18** – User profile endpoints are now available
  - **Feb 9, '18** – Suggested meal endpoint is now available
  - **Feb 23, '18** – Meal plan endpoints are now available
+ - **March 14, '18** - Adds a (currently optional) API token header for all requests. This will become mandatory soon.
