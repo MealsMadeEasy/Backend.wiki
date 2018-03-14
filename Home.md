@@ -11,7 +11,7 @@ There are two fields you need to send on **every** API request: `ApplicationID` 
 
 The server currently does not enforce these values, so for right now these values are ignored. To test your implementation, add an additional HTTP header called `ForceUsingTheNewApiValidationCheckToTestMyCode_DoNotPushThisFlagIntoAProductionBuild` with the value `true`. If you push this flag into a public repo, you will be shamed in Slack. With this header present, you can then try adding the `ApplicationId` and `ApiKey` headers to your requests. Once you've got it working, take out the absurdly long flag and push your code. When the switch is made, the server will continue to fulfill your requests seamlessly.
 
-If your application does not specify either an `ApplicationId` or `ApiKey`, the server will return a `400 BAD REQUEST` response. If either the `ApplicationId` or `ApiKey` are invalid, the server will return a `401 UNAUTHORIZED` response.
+If your application does not specify either an `ApplicationID` or `ApiKey`, the server will return a `400 BAD REQUEST` response. If either the `ApplicationID` or `ApiKey` are invalid, the server will return a `401 UNAUTHORIZED` response.
 
 ## Recent changes
  - **Jan 20, '18** – User profile endpoints are now available
