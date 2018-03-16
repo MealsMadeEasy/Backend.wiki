@@ -17,4 +17,5 @@ If your application does not specify either an `ApplicationID` or `ApiKey`, the 
  - **Jan 20, '18** – User profile endpoints are now available
  - **Feb 9, '18** – Suggested meal endpoint is now available
  - **Feb 23, '18** – Meal plan endpoints are now available
- - **March 14, '18** - Adds a (currently optional) API token header for all requests. This will become mandatory soon.
+ - **March 14, '18** – Adds a (currently optional) API token header for all requests. This will become mandatory soon.
+ - **March 16, '18** – Recipe endpoint is now available
