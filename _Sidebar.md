@@ -5,3 +5,4 @@
   - [/user/plan](Meal-Plan)
   - [/meals/suggested](Meals#mealssuggested)
   - [/meal/{id}](Meal#mealid)
+  - [/recipe/{id}](Recipe#recipeid)
