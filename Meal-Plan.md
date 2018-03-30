@@ -7,7 +7,7 @@ class MealPlan {
 }
 
 class MealPlanEntry {
-    date: Long, // A timestamp in milliseconds since January 1, 1970 (UTC)
+    date: Long, // A timestamp in milliseconds since January 1, 1970 (UTC). The time that this value represents will always be midnight.
     mealPeriod: String, // one of either "BREAKFAST", "LUNCH", or "DINNER"
     meals: List<MealPortion>
 }
@@ -24,7 +24,7 @@ class SparseMealPlan {
 }
 
 class SparseMealPlanEntry {
-    date: Long, // A timestamp in milliseconds since January 1, 1970 (UTC)
+    date: Long, // A timestamp in milliseconds since January 1, 1970 (UTC). The time that this value represents will always be midnight.
     mealPeriod: String, // one of either "BREAKFAST", "LUNCH", or "DINNER"
     meals: List<SparseMealPortion>
 }
@@ -43,4 +43,4 @@ To get the user's current meal plan, use the `GET` verb on the `/user/plan` endp
 ## Write (POST)
 **Requires Authentication**
 
-To set the user's current meal plan, use the `POST` verb on the `/user/plan` endpoint. The body of this request must contain a valid, non-null `SparseMealPlan` object in JSON format with all fields. Any meals that are scheduled for days in the past will be ignored. If the operation is successful, the endpoint will return the message `Ok` with a `200 OK` HTTP response code.
+To set the user's current meal plan, use the `POST` verb on the `/user/plan` endpoint. The body of this request must contain a valid, non-null `SparseMealPlan` object in JSON format with all fields. Any meals that are scheduled for days in the past will be ignored. If the operation is successful, the endpoint will return the message `Ok` with a `200 OK` HTTP response code. If any meal plan entry has a time that is not midnight in UTC, this endpoint will return a `400 BAD REQUEST` response code.
