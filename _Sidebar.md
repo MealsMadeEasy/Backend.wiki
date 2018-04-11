@@ -3,6 +3,7 @@
 - Endpoints
   - [/user/profile](User-Profile)
   - [/user/plan](Meal-Plan)
+  - [/user/groceries](Grocery-List)
   - [/meals/suggested](Meals#mealssuggested)
   - [/meals/search](Search)
   - [/meal/{id}](Meal#mealid)
