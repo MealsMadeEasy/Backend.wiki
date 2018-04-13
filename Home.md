@@ -19,3 +19,4 @@ If your application does not specify either an `ApplicationID` or `ApiKey`, the 
  - **March 28, '18** – The API token header requirement is now enforced for all requests.
  - **March 30, '18** – The `/user/plan` endpoint has been modified to prevent timezone related issues. In particular, all times sent must be at midnight in UTC. Additionally, this endpoint now sends meals that were scheduled yesterday, and allows the meal plan to be modified up to one day in the past. Note that "yesterday" here is relative to UTC, so this is intended to fix an issue where a user couldn't update their meal plan for the current day if UTC passes midnight before the user's timezone.
  - **April 10, '18** – The `/user/groceries` endpoint is now available
+ - **April 13, '18** – The `/user/groceries/purchased` endpoint is now available to mark groceries as purchased.
