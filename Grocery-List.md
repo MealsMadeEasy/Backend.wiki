@@ -33,3 +33,16 @@ Note that if an ingredient is partially purchased (e.g. a user marks an ingredie
 **Requires Authentication**
 
 To get the user's current current grocery list, use the `GET` verb on the `/user/groceries` endpoint. If the operation is successful, you'll receive a GrocerryList object in JSON format. Note that ingredients will only show up on this list if they are a component in a meal that the user has scheduled at any point in the future on their meal plan. If no such meals exist, then the GroceryList object returned will contain an empty list.
+
+# Marking Groceries as Purchased
+To mark groceries as purchased (or unpurchased), use the `/user/groceries/purchased` endpoint.
+
+## Mark as Purchased (PUT)
+**Requires Authentication**
+
+To mark an ingredient as purchased, use the `PUT` verb on `/user/groceries/purchased` endpoint, with the ingredient argument sent in the body of the request as an `Ingredient` object in JSON format. The server will then mark the _entire_ ingredient as purchased, regardless of the quantity field in the specified object. If the request is successful, a `200 OK` response will be returned with the body `Ok`.
+
+## Mark as Not Purchased (DELETE)
+**Requires Authentication**
+
+Using the DELETE verb on `/user/groceries/purchased` marks an ingredient as not purchased for a user's meal plan. It otherwise behaves exactly the same as PUT on this endpoint.
